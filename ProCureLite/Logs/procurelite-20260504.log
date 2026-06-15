@@ -1,0 +1,953 @@
+2026-05-04 15:23:20.488 +05:30 [INF] User profile is available. Using 'C:\Users\2318082\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-04 15:23:22.446 +05:30 [INF] Now listening on: http://localhost:5122
+2026-05-04 15:23:23.492 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-04 15:23:23.501 +05:30 [INF] Hosting environment: Development
+2026-05-04 15:23:23.508 +05:30 [INF] Content root path: C:\Users\2318082\source\repos\ProCureLite\ProCureLite
+2026-05-04 15:23:26.917 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 15:23:28.234 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-05-04 15:23:28.793 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:23:28.887 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 15:23:28.976 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 15:23:29.307 +05:30 [INF] Executed ViewResult - view Landing executed in 365.2291ms.
+2026-05-04 15:23:29.381 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 15:23:29.381 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 15:23:29.420 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 519.4849ms
+2026-05-04 15:23:29.546 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 142.0054ms
+2026-05-04 15:23:29.569 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:23:29.652 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 2797.9874ms
+2026-05-04 15:23:29.792 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 413.9799ms
+2026-05-04 15:24:41.960 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 15:24:42.124 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:24:42.135 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 15:24:42.159 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 15:24:42.214 +05:30 [INF] Executed ViewResult - view Landing executed in 58.7863ms.
+2026-05-04 15:24:42.228 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 75.5964ms
+2026-05-04 15:24:42.250 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:24:42.278 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 318.0517ms
+2026-05-04 15:24:42.387 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 15:24:42.429 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 15:24:42.449 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 70.9008ms
+2026-05-04 15:24:42.605 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 178.6425ms
+2026-05-04 15:24:49.594 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/favicon.ico - null null
+2026-05-04 15:24:49.684 +05:30 [INF] The file /favicon.ico was not modified
+2026-05-04 15:24:49.700 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/favicon.ico - 304 null image/x-icon 112.2418ms
+2026-05-04 15:30:22.416 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 15:30:22.592 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:30:22.614 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 15:30:22.655 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 15:30:22.696 +05:30 [INF] Executed ViewResult - view Landing executed in 42.3327ms.
+2026-05-04 15:30:22.763 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 110.3129ms
+2026-05-04 15:30:22.826 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 15:30:22.813 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 15:30:22.855 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:30:22.890 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 63.846ms
+2026-05-04 15:30:22.988 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 572.4123ms
+2026-05-04 15:30:23.074 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 261.1258ms
+2026-05-04 15:46:46.362 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 15:46:46.568 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:46:46.604 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 15:46:46.630 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 15:46:46.663 +05:30 [INF] Executed ViewResult - view Landing executed in 33.9176ms.
+2026-05-04 15:46:46.744 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 114.739ms
+2026-05-04 15:46:46.753 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 15:46:46.765 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 15:46:46.772 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 410.0349ms
+2026-05-04 15:46:46.879 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 114.7747ms
+2026-05-04 15:46:46.893 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 15:46:46.970 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 76.9929ms
+2026-05-04 16:05:00.063 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Register - null null
+2026-05-04 16:05:00.621 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Register (ProCureLite)'
+2026-05-04 16:05:00.814 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:05:00.980 +05:30 [INF] Executing ViewResult, running view Register.
+2026-05-04 16:05:01.132 +05:30 [INF] Executed ViewResult - view Register executed in 170.9293ms.
+2026-05-04 16:05:01.233 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Register (ProCureLite) in 285.1896ms
+2026-05-04 16:05:01.277 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Register (ProCureLite)'
+2026-05-04 16:05:01.430 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:05:01.431 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:05:01.463 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Register - 200 null text/html; charset=utf-8 1399.6759ms
+2026-05-04 16:05:02.142 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 712.7585ms
+2026-05-04 16:05:02.587 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1156.0801ms
+2026-05-04 16:05:27.269 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:05:27.377 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:05:27.409 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:05:27.457 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:05:27.515 +05:30 [INF] Executed ViewResult - view Login executed in 65.0413ms.
+2026-05-04 16:05:27.530 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 80.6046ms
+2026-05-04 16:05:27.553 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:05:27.580 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 314.1232ms
+2026-05-04 16:05:27.656 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:05:28.112 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:05:29.009 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1352.9542ms
+2026-05-04 16:05:29.947 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1838.1161ms
+2026-05-04 16:05:36.669 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:05:36.907 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:05:37.054 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:05:37.896 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:05:44.726 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:05:44.938 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:05:45.097 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:05:45.477 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:05:46.838 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:05:47.162 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:05:47.392 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:05:47.658 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:05:53.781 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:05:54.069 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:05:54.335 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:05:54.625 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:05:58.773 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:05:59.408 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:05:59.693 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:06:00.484 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:06:00.998 +05:30 [INF] Executed ViewResult - view Login executed in 514.38ms.
+2026-05-04 16:06:01.868 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:06:02.106 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:06:02.133 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 1649.4112ms
+2026-05-04 16:06:03.079 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1210.4755ms
+2026-05-04 16:06:04.435 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 2323.0566ms
+2026-05-04 16:06:04.563 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:06:05.762 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 6989.0821ms
+2026-05-04 16:06:18.118 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:06:18.293 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:18.425 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:06:18.467 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:06:22.353 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:06:24.276 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:24.308 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 36668.7135ms
+2026-05-04 16:06:24.312 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:06:24.312 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 5848.1638ms
+2026-05-04 16:06:24.313 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 29689.0822ms
+2026-05-04 16:06:24.384 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:06:24.399 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:24.427 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:24.362 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:25.987 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 1605.082ms
+2026-05-04 16:06:27.359 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:28.034 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:27.359 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:28.015 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:24.308 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 38854.6764ms
+2026-05-04 16:06:24.314 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 46995.5118ms
+2026-05-04 16:06:29.277 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:29.429 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 11311.8455ms
+2026-05-04 16:06:29.534 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 35758.5885ms
+2026-05-04 16:06:29.810 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 42972.0892ms
+2026-05-04 16:06:29.824 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:29.897 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:30.145 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 7792.4674ms
+2026-05-04 16:06:31.215 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:31.957 +05:30 [ERR] Unhandled exception occurred.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Connection Timeout Expired.  The timeout period elapsed during the post-login phase.  The connection could have timed out while waiting for server to complete the login process and respond; Or it could have timed out while attempting to create multiple active connections.  The duration spent while attempting to connect to this server was - [Pre-Login] initialization=37155; handshake=314; [Login] initialization=14; authentication=92; [Post-Login] complete=1052; 
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ThrowExceptionAndWarning(Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniError(TdsParserStateObject stateObj, UInt32 error)
+   at Microsoft.Data.SqlClient.TdsParserStateObject.ReadSniSyncOverAsync()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadNetworkPacket()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryPrepareBuffer()
+   at Microsoft.Data.SqlClient.TdsParserStateObject.TryReadByte(Byte& value)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, DbConnectionPoolGroupProviderInfo providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback, SspiContextProvider sspiContextProvider)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreatePooledConnection(DbConnection owningConnection, IDbConnectionPool pool, DbConnectionPoolKey poolKey, DbConnectionOptions options, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryRowAsync[T](IDbConnection cnn, Row row, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 488
+   at ProCureLite.Repositories.VendorRepository.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Repositories\VendorRepository.cs:line 55
+   at ProCureLite.Services.VendorService.LoginAsync(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Services\VendorService.cs:line 33
+   at ProCureLite.Controllers.VendorController.Login(LoginRequest request) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Controllers\VendorController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ProCureLite.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\2318082\source\repos\ProCureLite\ProCureLite\Middleware\ExceptionMiddleware.cs:line 22
+ClientConnectionId:69851e79-2412-4467-a8ca-08178d8efa85
+Error Number:-2,State:0,Class:11
+2026-05-04 16:06:32.372 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 47645.9091ms
+2026-05-04 16:06:33.225 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 500 null application/json 56555.6898ms
+2026-05-04 16:06:37.922 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:06:37.977 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:37.988 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:06:38.009 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:06:39.737 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 55
+2026-05-04 16:06:39.767 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:39.785 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:06:39.844 +05:30 [INF] Login attempt: vendor@procure.com
+2026-05-04 16:06:43.464 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:06:43.468 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:06:43.663 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 5656.6558ms
+2026-05-04 16:06:43.715 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 3873.3503ms
+2026-05-04 16:06:43.842 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:43.977 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:06:44.049 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 6130.8558ms
+2026-05-04 16:06:44.155 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 4418.1778ms
+2026-05-04 16:06:44.392 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 598
+2026-05-04 16:06:44.469 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 598
+2026-05-04 16:06:44.581 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:06:44.664 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:06:44.693 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:06:44.714 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:06:44.885 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:06:44.888 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:06:44.929 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 119.4139ms
+2026-05-04 16:06:44.948 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 70.5132ms
+2026-05-04 16:06:45.042 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:06:45.125 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:06:45.184 +05:30 [INF] Session started; Key:84164296-ec1e-9cbc-d6d5-8de670aef702, Id:700ecd69-4565-1348-2f27-485132e6c354
+2026-05-04 16:06:45.234 +05:30 [INF] Session started; Key:69ca69e6-ced1-2d1f-45dc-bca4e283d921, Id:c6257593-c664-c3c7-71d6-073c0eba655a
+2026-05-04 16:06:45.347 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 955.9857ms
+2026-05-04 16:06:45.371 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 901.7939ms
+2026-05-04 16:06:45.780 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/Submit - null null
+2026-05-04 16:06:45.953 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/Submit - null null
+2026-05-04 16:06:46.395 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:46.722 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:46.809 +05:30 [INF] Route matched with {action = "Submit", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Submit() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:06:46.945 +05:30 [INF] Route matched with {action = "Submit", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Submit() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:06:47.254 +05:30 [INF] Executing ViewResult, running view Submit.
+2026-05-04 16:06:47.443 +05:30 [INF] Executing ViewResult, running view Submit.
+2026-05-04 16:06:47.755 +05:30 [INF] Executed ViewResult - view Submit executed in 513.8488ms.
+2026-05-04 16:06:47.901 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:06:47.757 +05:30 [INF] Executed ViewResult - view Submit executed in 315.4041ms.
+2026-05-04 16:06:48.039 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:06:48.485 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.Submit (ProCureLite) in 1259.9147ms
+2026-05-04 16:06:49.088 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 1186.5606ms
+2026-05-04 16:06:49.305 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.Submit (ProCureLite) in 1864.3904ms
+2026-05-04 16:06:49.978 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1938.5747ms
+2026-05-04 16:06:50.173 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:50.616 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:50.901 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/Submit - 200 null text/html; charset=utf-8 5121.6001ms
+2026-05-04 16:06:50.965 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/Submit - 200 null text/html; charset=utf-8 5012.7687ms
+2026-05-04 16:06:53.867 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/Submit - null null
+2026-05-04 16:06:54.006 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:54.020 +05:30 [INF] Route matched with {action = "Submit", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Submit() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:06:54.042 +05:30 [INF] Executing ViewResult, running view Submit.
+2026-05-04 16:06:54.065 +05:30 [INF] Executed ViewResult - view Submit executed in 23.1929ms.
+2026-05-04 16:06:54.086 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.Submit (ProCureLite) in 44.5095ms
+2026-05-04 16:06:54.152 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:06:54.170 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/Submit - 200 null text/html; charset=utf-8 302.5613ms
+2026-05-04 16:06:54.195 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:06:54.317 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:06:54.748 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 552.4156ms
+2026-05-04 16:06:54.967 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 650.338ms
+2026-05-04 16:11:28.601 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Logout - null null
+2026-05-04 16:11:28.643 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:11:28.649 +05:30 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:11:28.742 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:11:28.750 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Logout (ProCureLite) in 94.4757ms
+2026-05-04 16:11:28.755 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:11:28.761 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Logout - 302 0 null 160.4083ms
+2026-05-04 16:11:28.774 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:11:28.786 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:11:28.813 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:11:28.824 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:11:28.828 +05:30 [INF] Executed ViewResult - view Login executed in 3.8642ms.
+2026-05-04 16:11:28.830 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 6.4981ms
+2026-05-04 16:11:28.833 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:11:28.840 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 65.6709ms
+2026-05-04 16:11:28.902 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:11:28.906 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:11:28.978 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.593ms
+2026-05-04 16:11:28.989 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 82.8144ms
+2026-05-04 16:11:31.643 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Register - null null
+2026-05-04 16:11:31.663 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Register (ProCureLite)'
+2026-05-04 16:11:31.674 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:11:31.690 +05:30 [INF] Executing ViewResult, running view Register.
+2026-05-04 16:11:31.706 +05:30 [INF] Executed ViewResult - view Register executed in 15.6367ms.
+2026-05-04 16:11:31.719 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Register (ProCureLite) in 28.5161ms
+2026-05-04 16:11:31.726 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Register (ProCureLite)'
+2026-05-04 16:11:31.733 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Register - 200 null text/html; charset=utf-8 90.0561ms
+2026-05-04 16:11:31.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:11:31.772 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:11:31.795 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 23.4ms
+2026-05-04 16:11:31.815 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.2547ms
+2026-05-04 16:12:02.978 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/register - application/json 95
+2026-05-04 16:12:03.010 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Register (ProCureLite)'
+2026-05-04 16:12:03.029 +05:30 [INF] Route matched with {action = "Register", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(ProCureLite.Models.Request.VendorRegisterRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:12:03.053 +05:30 [INF] Vendor registration attempt: arijit@bgmi.com
+2026-05-04 16:12:03.144 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.VendorRegisterResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:12:03.152 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Register (ProCureLite) in 113.3949ms
+2026-05-04 16:12:03.157 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Register (ProCureLite)'
+2026-05-04 16:12:03.161 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/register - 200 null application/json; charset=utf-8 184.2333ms
+2026-05-04 16:12:06.214 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:12:06.240 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:12:06.251 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:12:06.258 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:12:06.262 +05:30 [INF] Executed ViewResult - view Login executed in 3.5933ms.
+2026-05-04 16:12:06.264 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 6.532ms
+2026-05-04 16:12:06.275 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:12:06.280 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 66.5833ms
+2026-05-04 16:12:06.319 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:12:06.321 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:12:06.348 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 27.471ms
+2026-05-04 16:12:06.361 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.7694ms
+2026-05-04 16:12:22.371 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 52
+2026-05-04 16:12:22.384 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:12:22.388 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:12:22.402 +05:30 [INF] Login attempt: arijit@bgmi.com
+2026-05-04 16:12:22.446 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:12:22.453 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 51.8881ms
+2026-05-04 16:12:22.461 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:12:22.464 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 401 null application/json; charset=utf-8 92.5837ms
+2026-05-04 16:12:41.371 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 54
+2026-05-04 16:12:41.382 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:12:41.388 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:12:41.397 +05:30 [INF] Login attempt: admin@procure.com
+2026-05-04 16:12:41.416 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:12:41.419 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 24.1622ms
+2026-05-04 16:12:41.423 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:12:41.428 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 57.3301ms
+2026-05-04 16:12:41.438 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 594
+2026-05-04 16:12:41.445 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:12:41.448 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:12:41.455 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:12:41.457 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 2.6782ms
+2026-05-04 16:12:41.467 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:12:41.471 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 32.8564ms
+2026-05-04 16:12:41.503 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Vendors - null null
+2026-05-04 16:12:41.518 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:12:41.522 +05:30 [INF] Route matched with {action = "Vendors", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Vendors() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:12:41.534 +05:30 [INF] Executing ViewResult, running view Vendors.
+2026-05-04 16:12:41.561 +05:30 [INF] Executed ViewResult - view Vendors executed in 29.5855ms.
+2026-05-04 16:12:41.567 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Vendors (ProCureLite) in 38.1283ms
+2026-05-04 16:12:41.570 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:12:41.573 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Vendors - 200 null text/html; charset=utf-8 70.3402ms
+2026-05-04 16:12:41.630 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:12:41.651 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 21.0621ms
+2026-05-04 16:12:41.659 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:12:41.681 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.0624ms
+2026-05-04 16:12:44.489 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors - null null
+2026-05-04 16:12:44.834 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:44.848 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:12:44.857 +05:30 [INF] Admin fetching vendors with status: null
+2026-05-04 16:12:44.987 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:12:45.002 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 150.3969ms
+2026-05-04 16:12:45.008 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:45.014 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors - 200 null application/json; charset=utf-8 524.7811ms
+2026-05-04 16:12:49.956 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Pending - null null
+2026-05-04 16:12:49.981 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:49.991 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:12:50.016 +05:30 [INF] Admin fetching vendors with status: Pending
+2026-05-04 16:12:50.044 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:12:50.050 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 48.0066ms
+2026-05-04 16:12:50.056 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:50.063 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Pending - 200 null application/json; charset=utf-8 106.6197ms
+2026-05-04 16:12:58.216 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Active - null null
+2026-05-04 16:12:58.225 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:58.230 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:12:58.243 +05:30 [INF] Admin fetching vendors with status: Active
+2026-05-04 16:12:58.257 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:12:58.266 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 26.4297ms
+2026-05-04 16:12:58.271 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:12:58.274 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Active - 200 null application/json; charset=utf-8 57.8919ms
+2026-05-04 16:13:01.068 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Inactive - null null
+2026-05-04 16:13:01.080 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:01.084 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:13:01.088 +05:30 [INF] Admin fetching vendors with status: Inactive
+2026-05-04 16:13:01.097 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:13:01.102 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 14.3533ms
+2026-05-04 16:13:01.105 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:01.106 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Inactive - 200 null application/json; charset=utf-8 37.997ms
+2026-05-04 16:13:02.820 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Pending - null null
+2026-05-04 16:13:02.830 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:02.837 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:13:02.845 +05:30 [INF] Admin fetching vendors with status: Pending
+2026-05-04 16:13:02.853 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:13:02.855 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 11.4314ms
+2026-05-04 16:13:02.866 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:02.871 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors?status=Pending - 200 null application/json; charset=utf-8 50.8769ms
+2026-05-04 16:13:16.923 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:5122/api/admin/vendor/status - application/json 87
+2026-05-04 16:13:16.945 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.UpdateVendorStatus (ProCureLite)'
+2026-05-04 16:13:16.971 +05:30 [INF] Route matched with {action = "UpdateVendorStatus", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateVendorStatus(ProCureLite.Models.Request.UpdateVendorStatusRequest) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:13:17.009 +05:30 [INF] Admin updating vendor status: 8
+2026-05-04 16:13:17.103 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:13:17.221 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.UpdateVendorStatus (ProCureLite) in 231.5398ms
+2026-05-04 16:13:17.229 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.UpdateVendorStatus (ProCureLite)'
+2026-05-04 16:13:17.236 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:5122/api/admin/vendor/status - 200 null application/json; charset=utf-8 313.5506ms
+2026-05-04 16:13:17.250 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors - null null
+2026-05-04 16:13:17.258 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:17.260 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:13:17.266 +05:30 [INF] Admin fetching vendors with status: null
+2026-05-04 16:13:17.274 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:13:17.282 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 17.6534ms
+2026-05-04 16:13:17.286 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:17.289 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors - 200 null application/json; charset=utf-8 38.8368ms
+2026-05-04 16:13:25.231 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Logout - null null
+2026-05-04 16:13:25.249 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:13:25.254 +05:30 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:13:25.271 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:13:25.284 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Logout (ProCureLite) in 15.0374ms
+2026-05-04 16:13:25.291 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:13:25.301 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Logout - 302 0 null 70.1515ms
+2026-05-04 16:13:25.316 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:13:25.339 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:13:25.348 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:13:25.354 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:13:25.361 +05:30 [INF] Executed ViewResult - view Login executed in 7.044ms.
+2026-05-04 16:13:25.366 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 12.1175ms
+2026-05-04 16:13:25.370 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:13:25.378 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 61.7854ms
+2026-05-04 16:13:25.462 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:13:25.462 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:13:25.494 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 31.5276ms
+2026-05-04 16:13:25.508 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.9335ms
+2026-05-04 16:13:30.478 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Vendors - null null
+2026-05-04 16:13:30.516 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:13:30.526 +05:30 [INF] Route matched with {action = "Vendors", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Vendors() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:13:30.539 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:13:30.544 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Vendors (ProCureLite) in 6.5505ms
+2026-05-04 16:13:30.546 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:13:30.548 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Vendors - 302 0 null 69.5538ms
+2026-05-04 16:13:30.620 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:13:30.628 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 7.2546ms
+2026-05-04 16:13:34.174 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:13:34.183 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 8.8846ms
+2026-05-04 16:13:51.791 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 54
+2026-05-04 16:13:51.799 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:13:51.805 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:13:51.811 +05:30 [INF] Login attempt: admin@procure.com
+2026-05-04 16:13:51.841 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:13:51.846 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 36.0352ms
+2026-05-04 16:13:51.851 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:13:51.855 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 64.4694ms
+2026-05-04 16:13:51.863 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 594
+2026-05-04 16:13:51.872 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:13:51.875 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:13:51.883 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:13:51.886 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 3.9162ms
+2026-05-04 16:13:51.892 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:13:51.897 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 33.9402ms
+2026-05-04 16:13:51.926 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Vendors - null null
+2026-05-04 16:13:51.933 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:13:51.938 +05:30 [INF] Route matched with {action = "Vendors", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Vendors() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:13:51.947 +05:30 [INF] Executing ViewResult, running view Vendors.
+2026-05-04 16:13:51.952 +05:30 [INF] Executed ViewResult - view Vendors executed in 4.374ms.
+2026-05-04 16:13:51.963 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Vendors (ProCureLite) in 16.5652ms
+2026-05-04 16:13:51.979 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:13:51.991 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Vendors - 200 null text/html; charset=utf-8 63.9827ms
+2026-05-04 16:13:52.044 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:13:52.045 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:13:52.054 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 9.6783ms
+2026-05-04 16:13:52.072 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.7473ms
+2026-05-04 16:13:52.487 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors - null null
+2026-05-04 16:13:52.502 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:52.514 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:13:52.526 +05:30 [INF] Admin fetching vendors with status: null
+2026-05-04 16:13:52.580 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:13:52.590 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 64.1702ms
+2026-05-04 16:13:52.596 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:13:52.600 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors - 200 null application/json; charset=utf-8 112.9057ms
+2026-05-04 16:13:54.241 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Logout - null null
+2026-05-04 16:13:54.260 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:13:54.262 +05:30 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:13:54.272 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:13:54.277 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Logout (ProCureLite) in 5.2004ms
+2026-05-04 16:13:54.282 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:13:54.289 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Logout - 302 0 null 47.8414ms
+2026-05-04 16:13:54.300 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:13:54.321 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:13:54.326 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:13:54.334 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:13:54.338 +05:30 [INF] Executed ViewResult - view Login executed in 4.9592ms.
+2026-05-04 16:13:54.341 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 8.7412ms
+2026-05-04 16:13:54.344 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:13:54.353 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 53.3228ms
+2026-05-04 16:13:54.425 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:13:54.440 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:13:54.457 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.9384ms
+2026-05-04 16:13:54.461 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 20.8771ms
+2026-05-04 16:14:05.242 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 52
+2026-05-04 16:14:05.254 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:14:05.258 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:14:05.265 +05:30 [INF] Login attempt: arijit@bgmi.com
+2026-05-04 16:14:05.294 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:14:05.301 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 36.5451ms
+2026-05-04 16:14:05.303 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:14:05.309 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 66.6365ms
+2026-05-04 16:14:05.317 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 593
+2026-05-04 16:14:05.322 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:14:05.326 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:14:05.333 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:14:05.334 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 2.0097ms
+2026-05-04 16:14:05.336 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:14:05.340 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 22.3216ms
+2026-05-04 16:14:05.363 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/Submit - null null
+2026-05-04 16:14:05.380 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:14:05.382 +05:30 [INF] Route matched with {action = "Submit", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Submit() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:14:05.388 +05:30 [INF] Executing ViewResult, running view Submit.
+2026-05-04 16:14:05.398 +05:30 [INF] Executed ViewResult - view Submit executed in 9.6269ms.
+2026-05-04 16:14:05.402 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.Submit (ProCureLite) in 14.1995ms
+2026-05-04 16:14:05.416 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.Submit (ProCureLite)'
+2026-05-04 16:14:05.420 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/Submit - 200 null text/html; charset=utf-8 56.0855ms
+2026-05-04 16:14:05.447 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:14:05.447 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:14:05.458 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 11.1905ms
+2026-05-04 16:14:05.484 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4843ms
+2026-05-04 16:16:21.173 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/invoice/submit - application/json 178
+2026-05-04 16:16:21.188 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite)'
+2026-05-04 16:16:21.200 +05:30 [INF] Route matched with {action = "Submit", controller = "InvoiceApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Submit(ProCureLite.Models.Request.SubmitInvoiceRequest) on controller ProCureLite.Controllers.InvoiceApiController (ProCureLite).
+2026-05-04 16:16:21.278 +05:30 [INF] Invoice submission by VendorId: 1
+2026-05-04 16:16:21.423 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.SubmitInvoiceResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:16:21.459 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite) in 250.5309ms
+2026-05-04 16:16:21.471 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite)'
+2026-05-04 16:16:21.480 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/invoice/submit - 200 null application/json; charset=utf-8 307.6249ms
+2026-05-04 16:16:41.786 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/invoice/submit - application/json 176
+2026-05-04 16:16:41.799 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite)'
+2026-05-04 16:16:41.804 +05:30 [INF] Route matched with {action = "Submit", controller = "InvoiceApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Submit(ProCureLite.Models.Request.SubmitInvoiceRequest) on controller ProCureLite.Controllers.InvoiceApiController (ProCureLite).
+2026-05-04 16:16:41.815 +05:30 [INF] Invoice submission by VendorId: 1
+2026-05-04 16:16:41.837 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.SubmitInvoiceResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:16:41.849 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite) in 40.2163ms
+2026-05-04 16:16:41.853 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceApiController.Submit (ProCureLite)'
+2026-05-04 16:16:41.855 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/invoice/submit - 400 null application/json; charset=utf-8 69.1685ms
+2026-05-04 16:17:42.712 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/History - null null
+2026-05-04 16:17:42.754 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.History (ProCureLite)'
+2026-05-04 16:17:42.776 +05:30 [INF] Route matched with {action = "History", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult History() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:17:42.791 +05:30 [INF] Executing ViewResult, running view History.
+2026-05-04 16:17:42.812 +05:30 [INF] Executed ViewResult - view History executed in 21.9071ms.
+2026-05-04 16:17:42.821 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.History (ProCureLite) in 32.3923ms
+2026-05-04 16:17:42.829 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.History (ProCureLite)'
+2026-05-04 16:17:42.838 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/History - 200 null text/html; charset=utf-8 127.8632ms
+2026-05-04 16:17:42.913 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:17:42.915 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:17:42.945 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 30.4644ms
+2026-05-04 16:17:42.953 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.7313ms
+2026-05-04 16:17:43.500 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/invoice/vendor/1 - null null
+2026-05-04 16:17:43.511 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceApiController.GetVendorInvoices (ProCureLite)'
+2026-05-04 16:17:43.537 +05:30 [INF] Route matched with {action = "GetVendorInvoices", controller = "InvoiceApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetVendorInvoices(Int32) on controller ProCureLite.Controllers.InvoiceApiController (ProCureLite).
+2026-05-04 16:17:43.558 +05:30 [INF] Fetching invoices for VendorId: 1
+2026-05-04 16:17:43.609 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:17:43.649 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceApiController.GetVendorInvoices (ProCureLite) in 100.3146ms
+2026-05-04 16:17:43.657 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceApiController.GetVendorInvoices (ProCureLite)'
+2026-05-04 16:17:43.663 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/invoice/vendor/1 - 200 null application/json; charset=utf-8 163.6292ms
+2026-05-04 16:20:06.515 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Logout - null null
+2026-05-04 16:20:06.569 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:20:06.578 +05:30 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:20:06.585 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:20:06.590 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Logout (ProCureLite) in 5.5138ms
+2026-05-04 16:20:06.596 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:20:06.599 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Logout - 302 0 null 84.6643ms
+2026-05-04 16:20:06.616 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:20:06.633 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:20:06.635 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:20:06.641 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:20:06.646 +05:30 [INF] Executed ViewResult - view Login executed in 4.9097ms.
+2026-05-04 16:20:06.653 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 12.9687ms
+2026-05-04 16:20:06.656 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:20:06.663 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 46.444ms
+2026-05-04 16:20:06.721 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:20:06.721 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:20:06.732 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 11.3557ms
+2026-05-04 16:20:06.789 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.2226ms
+2026-05-04 16:20:16.563 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 56
+2026-05-04 16:20:16.578 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:20:16.580 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:20:16.590 +05:30 [INF] Login attempt: finance@procure.com
+2026-05-04 16:20:16.613 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:20:16.624 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 36.9068ms
+2026-05-04 16:20:16.629 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:20:16.638 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 74.3988ms
+2026-05-04 16:20:16.647 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 603
+2026-05-04 16:20:16.655 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:20:16.657 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:20:16.661 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:20:16.664 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 3.198ms
+2026-05-04 16:20:16.669 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:20:16.673 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 25.6604ms
+2026-05-04 16:20:16.692 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Dashboard/Index - null null
+2026-05-04 16:20:16.706 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.DashboardController.Index (ProCureLite)'
+2026-05-04 16:20:16.711 +05:30 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller ProCureLite.Controllers.DashboardController (ProCureLite).
+2026-05-04 16:20:16.722 +05:30 [INF] Executing ViewResult, running view Index.
+2026-05-04 16:20:16.731 +05:30 [INF] Executed ViewResult - view Index executed in 11.9919ms.
+2026-05-04 16:20:16.736 +05:30 [INF] Executed action ProCureLite.Controllers.DashboardController.Index (ProCureLite) in 20.1816ms
+2026-05-04 16:20:16.745 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.DashboardController.Index (ProCureLite)'
+2026-05-04 16:20:16.751 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Dashboard/Index - 200 null text/html; charset=utf-8 58.8408ms
+2026-05-04 16:20:16.799 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:20:16.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:20:16.823 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 24.3853ms
+2026-05-04 16:20:16.851 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.4314ms
+2026-05-04 16:20:17.359 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - application/json null
+2026-05-04 16:20:17.370 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:20:17.391 +05:30 [INF] Route matched with {action = "GetSummary", controller = "DashboardApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSummary() on controller ProCureLite.Controllers.DashboardApiController (ProCureLite).
+2026-05-04 16:20:17.408 +05:30 [INF] Dashboard summary requested.
+2026-05-04 16:20:17.512 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:20:17.535 +05:30 [INF] Executed action ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite) in 137.9706ms
+2026-05-04 16:20:17.539 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:20:17.542 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - 200 null application/json; charset=utf-8 183.1225ms
+2026-05-04 16:20:53.579 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Invoice/Review - null null
+2026-05-04 16:20:53.605 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceController.Review (ProCureLite)'
+2026-05-04 16:20:53.624 +05:30 [INF] Route matched with {action = "Review", controller = "Invoice"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Review() on controller ProCureLite.Controllers.InvoiceController (ProCureLite).
+2026-05-04 16:20:53.635 +05:30 [INF] Executing ViewResult, running view Review.
+2026-05-04 16:20:53.651 +05:30 [INF] Executed ViewResult - view Review executed in 17.6821ms.
+2026-05-04 16:20:53.662 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceController.Review (ProCureLite) in 29.2641ms
+2026-05-04 16:20:53.672 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceController.Review (ProCureLite)'
+2026-05-04 16:20:53.682 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Invoice/Review - 200 null text/html; charset=utf-8 102.361ms
+2026-05-04 16:20:53.745 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:20:53.748 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:20:53.770 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 23.8148ms
+2026-05-04 16:20:53.779 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.8137ms
+2026-05-04 16:20:53.938 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - null null
+2026-05-04 16:20:53.956 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:20:53.964 +05:30 [INF] Route matched with {action = "GetSummary", controller = "DashboardApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSummary() on controller ProCureLite.Controllers.DashboardApiController (ProCureLite).
+2026-05-04 16:20:53.978 +05:30 [INF] Dashboard summary requested.
+2026-05-04 16:20:54.010 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:20:54.026 +05:30 [INF] Executed action ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite) in 52.5008ms
+2026-05-04 16:20:54.032 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:20:54.036 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - 200 null application/json; charset=utf-8 98.4473ms
+2026-05-04 16:21:08.817 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:5122/api/invoice/review - application/json 93
+2026-05-04 16:21:08.831 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.InvoiceApiController.Review (ProCureLite)'
+2026-05-04 16:21:08.846 +05:30 [INF] Route matched with {action = "Review", controller = "InvoiceApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Review(ProCureLite.Models.Request.ReviewInvoiceRequest) on controller ProCureLite.Controllers.InvoiceApiController (ProCureLite).
+2026-05-04 16:21:08.872 +05:30 [INF] Invoice review by: finance@procure.com
+2026-05-04 16:21:08.918 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.ReviewInvoiceResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:21:08.945 +05:30 [INF] Executed action ProCureLite.Controllers.InvoiceApiController.Review (ProCureLite) in 89.0185ms
+2026-05-04 16:21:08.957 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.InvoiceApiController.Review (ProCureLite)'
+2026-05-04 16:21:08.962 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:5122/api/invoice/review - 200 null application/json; charset=utf-8 145.1016ms
+2026-05-04 16:21:08.972 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - null null
+2026-05-04 16:21:08.983 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:21:08.986 +05:30 [INF] Route matched with {action = "GetSummary", controller = "DashboardApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSummary() on controller ProCureLite.Controllers.DashboardApiController (ProCureLite).
+2026-05-04 16:21:08.998 +05:30 [INF] Dashboard summary requested.
+2026-05-04 16:21:09.007 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:21:09.014 +05:30 [INF] Executed action ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite) in 20.6358ms
+2026-05-04 16:21:09.017 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.DashboardApiController.GetSummary (ProCureLite)'
+2026-05-04 16:21:09.019 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/dashboard/summary - 200 null application/json; charset=utf-8 46.9916ms
+2026-05-04 16:21:17.109 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Logout - null null
+2026-05-04 16:21:17.120 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:21:17.124 +05:30 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:21:17.127 +05:30 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2026-05-04 16:21:17.129 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Logout (ProCureLite) in 1.8862ms
+2026-05-04 16:21:17.131 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Logout (ProCureLite)'
+2026-05-04 16:21:17.135 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Logout - 302 0 null 26.0073ms
+2026-05-04 16:21:17.144 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Auth/Login - null null
+2026-05-04 16:21:17.153 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:21:17.156 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:21:17.158 +05:30 [INF] Executing ViewResult, running view Login.
+2026-05-04 16:21:17.160 +05:30 [INF] Executed ViewResult - view Login executed in 2.0759ms.
+2026-05-04 16:21:17.163 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.Login (ProCureLite) in 4.3288ms
+2026-05-04 16:21:17.164 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.Login (ProCureLite)'
+2026-05-04 16:21:17.175 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Auth/Login - 200 null text/html; charset=utf-8 31.6753ms
+2026-05-04 16:21:17.240 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:21:17.240 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:21:17.269 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 28.6146ms
+2026-05-04 16:21:17.285 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.7838ms
+2026-05-04 16:21:31.099 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 53
+2026-05-04 16:21:31.113 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:21:31.116 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:21:31.119 +05:30 [INF] Login attempt: admin@procure.com
+2026-05-04 16:21:31.136 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:21:31.142 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 23.1344ms
+2026-05-04 16:21:31.146 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:21:31.148 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 401 null application/json; charset=utf-8 49.671ms
+2026-05-04 16:21:37.959 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/api/vendor/login - application/json 54
+2026-05-04 16:21:37.976 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:21:37.980 +05:30 [INF] Route matched with {action = "Login", controller = "Vendor"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ProCureLite.Models.Request.LoginRequest) on controller ProCureLite.Controllers.VendorController (ProCureLite).
+2026-05-04 16:21:37.988 +05:30 [INF] Login attempt: admin@procure.com
+2026-05-04 16:21:38.013 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[ProCureLite.Models.Response.LoginResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-04 16:21:38.026 +05:30 [INF] Executed action ProCureLite.Controllers.VendorController.Login (ProCureLite) in 39.103ms
+2026-05-04 16:21:38.030 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.VendorController.Login (ProCureLite)'
+2026-05-04 16:21:38.040 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/api/vendor/login - 200 null application/json; charset=utf-8 81.4428ms
+2026-05-04 16:21:38.079 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - application/json 594
+2026-05-04 16:21:38.089 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:21:38.092 +05:30 [INF] Route matched with {action = "SaveSession", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SaveSession(ProCureLite.Controllers.SessionRequest) on controller ProCureLite.Controllers.AuthController (ProCureLite).
+2026-05-04 16:21:38.098 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-05-04 16:21:38.101 +05:30 [INF] Executed action ProCureLite.Controllers.AuthController.SaveSession (ProCureLite) in 3.3902ms
+2026-05-04 16:21:38.106 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AuthController.SaveSession (ProCureLite)'
+2026-05-04 16:21:38.111 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5122/Auth/SaveSession - 200 0 null 31.5688ms
+2026-05-04 16:21:38.159 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Vendors - null null
+2026-05-04 16:21:38.175 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:21:38.179 +05:30 [INF] Route matched with {action = "Vendors", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Vendors() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:21:38.185 +05:30 [INF] Executing ViewResult, running view Vendors.
+2026-05-04 16:21:38.197 +05:30 [INF] Executed ViewResult - view Vendors executed in 11.5659ms.
+2026-05-04 16:21:38.202 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Vendors (ProCureLite) in 17.1298ms
+2026-05-04 16:21:38.210 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:21:38.214 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Vendors - 200 null text/html; charset=utf-8 54.94ms
+2026-05-04 16:21:38.279 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:21:38.279 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:21:38.339 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 60.892ms
+2026-05-04 16:21:38.359 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.6737ms
+2026-05-04 16:21:38.682 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors - null null
+2026-05-04 16:21:38.709 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:21:38.718 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:21:38.735 +05:30 [INF] Admin fetching vendors with status: null
+2026-05-04 16:21:38.830 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:21:38.842 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 108.6118ms
+2026-05-04 16:21:38.859 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:21:38.880 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors - 200 null application/json; charset=utf-8 198.7663ms
+2026-05-04 16:21:45.582 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Users - null null
+2026-05-04 16:21:45.605 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Users (ProCureLite)'
+2026-05-04 16:21:45.615 +05:30 [INF] Route matched with {action = "Users", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Users() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:21:45.627 +05:30 [INF] Executing ViewResult, running view Users.
+2026-05-04 16:21:45.638 +05:30 [INF] Executed ViewResult - view Users executed in 13.9844ms.
+2026-05-04 16:21:45.647 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Users (ProCureLite) in 23.5411ms
+2026-05-04 16:21:45.653 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Users (ProCureLite)'
+2026-05-04 16:21:45.656 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Users - 200 null text/html; charset=utf-8 73.9689ms
+2026-05-04 16:21:45.709 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:21:45.718 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:21:45.727 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/users - null null
+2026-05-04 16:21:45.737 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.2317ms
+2026-05-04 16:21:45.737 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 19.7135ms
+2026-05-04 16:21:45.747 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllUsers (ProCureLite)'
+2026-05-04 16:21:45.797 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllUsers() on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:21:45.811 +05:30 [INF] Admin fetching all users.
+2026-05-04 16:21:45.854 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.UserListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:21:45.901 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllUsers (ProCureLite) in 91.801ms
+2026-05-04 16:21:45.910 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllUsers (ProCureLite)'
+2026-05-04 16:21:45.915 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/users - 200 null application/json; charset=utf-8 188.7751ms
+2026-05-04 16:22:07.588 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/Vendors - null null
+2026-05-04 16:22:07.622 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:22:07.628 +05:30 [INF] Route matched with {action = "Vendors", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Vendors() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:22:07.635 +05:30 [INF] Executing ViewResult, running view Vendors.
+2026-05-04 16:22:07.639 +05:30 [INF] Executed ViewResult - view Vendors executed in 4.1274ms.
+2026-05-04 16:22:07.645 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.Vendors (ProCureLite) in 9.7296ms
+2026-05-04 16:22:07.650 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.Vendors (ProCureLite)'
+2026-05-04 16:22:07.654 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/Vendors - 200 null text/html; charset=utf-8 65.9381ms
+2026-05-04 16:22:07.709 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:22:07.720 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/vendors - null null
+2026-05-04 16:22:07.716 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:22:07.752 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:22:07.765 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 49.4072ms
+2026-05-04 16:22:07.779 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 69.978ms
+2026-05-04 16:22:07.802 +05:30 [INF] Route matched with {action = "GetAllVendors", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllVendors(System.String) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:22:07.844 +05:30 [INF] Admin fetching vendors with status: null
+2026-05-04 16:22:07.860 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.VendorListResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:22:07.870 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite) in 27.4946ms
+2026-05-04 16:22:07.878 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAllVendors (ProCureLite)'
+2026-05-04 16:22:07.886 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/vendors - 200 null application/json; charset=utf-8 166.1164ms
+2026-05-04 16:22:14.178 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/Admin/AuditLogs - null null
+2026-05-04 16:22:14.195 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminController.AuditLogs (ProCureLite)'
+2026-05-04 16:22:14.200 +05:30 [INF] Route matched with {action = "AuditLogs", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AuditLogs() on controller ProCureLite.Controllers.AdminController (ProCureLite).
+2026-05-04 16:22:14.209 +05:30 [INF] Executing ViewResult, running view AuditLogs.
+2026-05-04 16:22:14.258 +05:30 [INF] Executed ViewResult - view AuditLogs executed in 51.6011ms.
+2026-05-04 16:22:14.265 +05:30 [INF] Executed action ProCureLite.Controllers.AdminController.AuditLogs (ProCureLite) in 59.5923ms
+2026-05-04 16:22:14.275 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminController.AuditLogs (ProCureLite)'
+2026-05-04 16:22:14.282 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/Admin/AuditLogs - 200 null text/html; charset=utf-8 103.7998ms
+2026-05-04 16:22:14.321 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:22:14.322 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:22:14.337 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 15.2343ms
+2026-05-04 16:22:14.343 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.2321ms
+2026-05-04 16:22:17.798 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/audit-logs? - null null
+2026-05-04 16:22:17.810 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite)'
+2026-05-04 16:22:17.834 +05:30 [INF] Route matched with {action = "GetAuditLogs", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAuditLogs(ProCureLite.Models.Request.GetAuditLogsRequest) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:22:17.860 +05:30 [INF] Admin fetching audit logs.
+2026-05-04 16:22:17.892 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.AuditLogResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:22:17.907 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite) in 63.8198ms
+2026-05-04 16:22:17.916 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite)'
+2026-05-04 16:22:17.922 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/audit-logs? - 200 null application/json; charset=utf-8 123.9091ms
+2026-05-04 16:22:40.844 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/api/admin/audit-logs?fromDate=2026-05-03T18:30:00.000Z&toDate=2026-05-04T18:29:59.999Z& - null null
+2026-05-04 16:22:40.855 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite)'
+2026-05-04 16:22:40.858 +05:30 [INF] Route matched with {action = "GetAuditLogs", controller = "AdminApi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAuditLogs(ProCureLite.Models.Request.GetAuditLogsRequest) on controller ProCureLite.Controllers.AdminApiController (ProCureLite).
+2026-05-04 16:22:40.876 +05:30 [INF] Admin fetching audit logs.
+2026-05-04 16:22:40.893 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProCureLite.Models.Response.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[ProCureLite.Models.Response.AuditLogResponse, ProCureLite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-04 16:22:40.903 +05:30 [INF] Executed action ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite) in 36.0137ms
+2026-05-04 16:22:40.907 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.AdminApiController.GetAuditLogs (ProCureLite)'
+2026-05-04 16:22:40.911 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/api/admin/audit-logs?fromDate=2026-05-03T18:30:00.000Z&toDate=2026-05-04T18:29:59.999Z& - 200 null application/json; charset=utf-8 66.6707ms
+2026-05-04 16:25:38.610 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 16:25:38.664 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 16:25:38.675 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 16:25:38.682 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 16:25:38.690 +05:30 [INF] Executed ViewResult - view Landing executed in 9.2111ms.
+2026-05-04 16:25:38.694 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 13.6474ms
+2026-05-04 16:25:38.698 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 16:25:38.704 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 94.099ms
+2026-05-04 16:25:38.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:25:38.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:25:38.792 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 29.5982ms
+2026-05-04 16:25:38.830 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.7621ms
+2026-05-04 16:25:43.136 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:25:43.152 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 15.0206ms
+2026-05-04 16:25:48.240 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-05-04 16:25:48.255 +05:30 [INF] Executing endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 16:25:48.257 +05:30 [INF] Route matched with {action = "Landing", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Landing() on controller ProCureLite.Controllers.HomeController (ProCureLite).
+2026-05-04 16:25:48.263 +05:30 [INF] Executing ViewResult, running view Landing.
+2026-05-04 16:25:48.271 +05:30 [INF] Executed ViewResult - view Landing executed in 7.3228ms.
+2026-05-04 16:25:48.274 +05:30 [INF] Executed action ProCureLite.Controllers.HomeController.Landing (ProCureLite) in 11.327ms
+2026-05-04 16:25:48.280 +05:30 [INF] Executed endpoint 'ProCureLite.Controllers.HomeController.Landing (ProCureLite)'
+2026-05-04 16:25:48.285 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 200 null text/html; charset=utf-8 45.1862ms
+2026-05-04 16:25:48.343 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_vs/browserLink - null null
+2026-05-04 16:25:48.348 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-04 16:25:48.366 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_framework/aspnetcore-browser-refresh.js - 200 16507 application/javascript; charset=utf-8 18.8074ms
+2026-05-04 16:25:48.368 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.5366ms

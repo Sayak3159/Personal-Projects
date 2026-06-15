@@ -1,0 +1,158 @@
+﻿@{
+    ViewData["Title"] = "Audit Logs";
+    Layout = "_Layout";
+}
+
+<div class="row mt-4 px-3">
+    <div class="col-12 mb-3">
+        <h4 class="fw-bold">
+            <i class="bi bi-journal-text me-2 text-primary"></i>Audit Logs
+        </h4>
+    </div>
+
+    <!-- Filters -->
+    <div class="col-12 mb-4">
+        <div class="card p-4">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <label class="form-label">From Date</label>
+                    <input type="date" id="fromDate" class="form-control" />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">To Date</label>
+                    <input type="date" id="toDate" class="form-control" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label">Action</label>
+                    <select id="action" class="form-select">
+                        <option value="">All</option>
+                        <option value="Insert">Insert</option>
+                        <option value="Approve">Approve</option>
+                        <option value="Reject">Reject</option>
+                        <option value="StatusUpdate">Status Update</option>
+                        <option value="Deactivate">Deactivate</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label">Table</label>
+                    <select id="tableName" class="form-select">
+                        <option value="">All</option>
+                        <option value="Invoices">Invoices</option>
+                        <option value="Vendors">Vendors</option>
+                        <option value="Users">Users</option>
+                    </select>
+                </div>
+                <div class="col-md-2 d-flex align-items-end">
+                    <button class="btn btn-primary w-100" onclick="loadAuditLogs()">
+                        <i class="bi bi-search me-1"></i>Filter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audit Log Table -->
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Table</th>
+                            <th>Record ID</th>
+                            <th>Action</th>
+                            <th>Old Status</th>
+                            <th>New Status</th>
+                            <th>Changed By</th>
+                            <th>When</th>
+                            <th>Remarks</th>
+                        </tr>
+                    </thead>
+                    <tbody id="auditList">
+                        <tr>
+                            <td colspan="9" class="text-center">
+                                Click Filter to load logs
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const token = '@Html.Raw(Context.Session.GetString("Token") ?? "")';
+
+        async function loadAuditLogs() {
+            const fromDate  = document.getElementById('fromDate').value;
+            const toDate    = document.getElementById('toDate').value;
+            const action    = document.getElementById('action').value;
+            const tableName = document.getElementById('tableName').value;
+
+                    let url = '/api/admin/audit-logs?';
+        if (fromDate) {
+            const from = new Date(fromDate);
+            from.setHours(0, 0, 0, 0);
+            url += 'fromDate=' + from.toISOString() + '&';
+        }
+        if (toDate) {
+            const to = new Date(toDate);
+            to.setHours(23, 59, 59, 999);
+            url += 'toDate=' + to.toISOString() + '&';
+        }
+        if (action)    url += 'action='    + action    + '&';
+        if (tableName) url += 'tableName=' + tableName + '&';
+
+            const response = await fetch(url, {
+                headers: { 'Authorization': 'Bearer ' + token }
+            });
+
+            const result = await response.json();
+            console.log('Audit Response:', JSON.stringify(result));
+
+            const tbody = document.getElementById('auditList');
+
+            if (result.success && result.data && result.data.length > 0) {
+                tbody.innerHTML = result.data.map(function(a) {
+                    const auditId   = a.AuditId   || a.auditId   || '-';
+                    const tableName = a.TableName  || a.tableName || '-';
+                    const recordId  = a.RecordId   || a.recordId  || '-';
+                    const action    = a.Action     || a.action    || '-';
+                    const oldStatus = a.OldStatus  || a.oldStatus || '-';
+                    const newStatus = a.NewStatus  || a.newStatus || '-';
+                    const changedBy = a.ChangedBy  || a.changedBy || '-';
+                    const changedAt = a.ChangedAt  || a.changedAt || '-';
+                    const remarks   = a.Remarks    || a.remarks   || '-';
+
+                    return '<tr>'
+                        + '<td>' + auditId + '</td>'
+                        + '<td>' + tableName + '</td>'
+                        + '<td>' + recordId + '</td>'
+                        + '<td>' + getActionBadge(action) + '</td>'
+                        + '<td>' + oldStatus + '</td>'
+                        + '<td>' + newStatus + '</td>'
+                        + '<td>' + changedBy + '</td>'
+                        + '<td>' + new Date(changedAt).toLocaleString() + '</td>'
+                        + '<td>' + remarks + '</td>'
+                        + '</tr>';
+                }).join('');
+            } else {
+                tbody.innerHTML = '<tr><td colspan="9" class="text-center">No logs found</td></tr>';
+            }
+        }
+
+        function getActionBadge(action) {
+            const badges = {
+                'Insert':       '<span class="badge bg-primary">Insert</span>',
+                'Approve':      '<span class="badge bg-success">Approve</span>',
+                'Reject':       '<span class="badge bg-danger">Reject</span>',
+                'StatusUpdate': '<span class="badge bg-warning">Status Update</span>',
+                'Deactivate':   '<span class="badge bg-secondary">Deactivate</span>'
+            };
+            return badges[action] || action;
+        }
+    </script>
+}

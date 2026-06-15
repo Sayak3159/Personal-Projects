@@ -1,0 +1,111 @@
+﻿@{
+    ViewData["Title"] = "My Invoices";
+    Layout = "_Layout";
+}
+
+<div class="row mt-4 px-3">
+    <div class="col-12 mb-3">
+        <h4 class="fw-bold">
+            <i class="bi bi-file-earmark-text me-2 text-primary"></i>My Invoices
+        </h4>
+    </div>
+
+    <!-- Status Filter -->
+    <div class="col-12 mb-3">
+        <button class="btn btn-outline-secondary btn-sm me-2" onclick="loadInvoices(null)">All</button>
+        <button class="btn btn-outline-warning btn-sm me-2" onclick="loadInvoices('UnderReview')">Under Review</button>
+        <button class="btn btn-outline-success btn-sm me-2" onclick="loadInvoices('Approved')">Approved</button>
+        <button class="btn btn-outline-danger btn-sm" onclick="loadInvoices('Rejected')">Rejected</button>
+    </div>
+
+    <!-- Invoice Table -->
+    <div class="col-12">
+        <div class="card p-4">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Invoice No</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Reviewed By</th>
+                            <th>Rejection Reason</th>
+                            <th>Submitted</th>
+                        </tr>
+                    </thead>
+                    <tbody id="invoiceList">
+                        <tr>
+                            <td colspan="7" class="text-center">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const token    = '@Html.Raw(Context.Session.GetString("Token") ?? "")';
+        const vendorId = 1;
+        let allInvoices = [];
+
+        async function loadInvoices(statusFilter) {
+            const response = await fetch('/api/invoice/vendor/' + vendorId, {
+                headers: { 'Authorization': 'Bearer ' + token }
+            });
+
+            const result = await response.json();
+            console.log('Invoice History:', JSON.stringify(result));
+
+            const tbody = document.getElementById('invoiceList');
+
+            if (result.success && result.data && result.data.length > 0) {
+                allInvoices = result.data;
+                const filtered = statusFilter
+                    ? allInvoices.filter(i => (i.Status || i.status) === statusFilter)
+                    : allInvoices;
+
+                if (filtered.length === 0) {
+                    tbody.innerHTML = '<tr><td colspan="7" class="text-center">No invoices found</td></tr>';
+                    return;
+                }
+
+                tbody.innerHTML = filtered.map(function(i) {
+                    const invoiceNo      = i.InvoiceNo      || i.invoiceNo      || '-';
+                    const invoiceDate    = i.InvoiceDate    || i.invoiceDate    || '-';
+                    const amount         = i.Amount         || i.amount         || 0;
+                    const status         = i.Status         || i.status         || '-';
+                    const reviewedBy     = i.ReviewedBy     || i.reviewedBy     || '-';
+                    const rejectionReason = i.RejectionReason || i.rejectionReason || '-';
+                    const createdAt      = i.CreatedAt      || i.createdAt      || '-';
+
+                    return '<tr>'
+                        + '<td><strong>' + invoiceNo + '</strong></td>'
+                        + '<td>' + new Date(invoiceDate).toLocaleDateString() + '</td>'
+                        + '<td>₹' + (amount ?? 0).toLocaleString() + '</td>'
+                        + '<td>' + getBadge(status) + '</td>'
+                        + '<td>' + (reviewedBy !== '-' ? reviewedBy : '<span class="text-muted">Pending</span>') + '</td>'
+                        + '<td>' + (rejectionReason !== '-' ? '<span class="text-danger">' + rejectionReason + '</span>' : '-') + '</td>'
+                        + '<td>' + new Date(createdAt).toLocaleDateString() + '</td>'
+                        + '</tr>';
+                }).join('');
+            } else {
+                tbody.innerHTML = '<tr><td colspan="7" class="text-center">No invoices found</td></tr>';
+            }
+        }
+
+        function getBadge(status) {
+            const badges = {
+                'UnderReview': '<span class="badge bg-warning">Under Review</span>',
+                'Approved':    '<span class="badge bg-success">Approved</span>',
+                'Rejected':    '<span class="badge bg-danger">Rejected</span>',
+                'Duplicate':   '<span class="badge bg-secondary">Duplicate</span>'
+            };
+            return badges[status] || status;
+        }
+
+        loadInvoices(null);
+    </script>
+}

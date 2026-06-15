@@ -1,0 +1,159 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "_Layout";
+}
+
+<div class="row mt-4 px-3">
+    <div class="col-12 mb-4">
+        <h4 class="fw-bold">
+            <i class="bi bi-speedometer2 me-2 text-primary"></i>Dashboard
+        </h4>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-file-earmark-text fs-2 text-primary"></i>
+            <h3 class="fw-bold mt-2" id="totalInvoices">-</h3>
+            <p class="text-muted mb-0">Total Invoices</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-hourglass-split fs-2 text-warning"></i>
+            <h3 class="fw-bold mt-2" id="underReview">-</h3>
+            <p class="text-muted mb-0">Under Review</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-check-circle fs-2 text-success"></i>
+            <h3 class="fw-bold mt-2" id="approved">-</h3>
+            <p class="text-muted mb-0">Approved</p>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-x-circle fs-2 text-danger"></i>
+            <h3 class="fw-bold mt-2" id="rejected">-</h3>
+            <p class="text-muted mb-0">Rejected</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-currency-dollar fs-2 text-success"></i>
+            <h4 class="fw-bold mt-2" id="approvedAmount">-</h4>
+            <p class="text-muted mb-0">Approved Amount</p>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-clock-history fs-2 text-warning"></i>
+            <h4 class="fw-bold mt-2" id="pendingAmount">-</h4>
+            <p class="text-muted mb-0">Pending Amount</p>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card p-3 text-center">
+            <i class="bi bi-exclamation-triangle fs-2 text-danger"></i>
+            <h4 class="fw-bold mt-2" id="duplicates">-</h4>
+            <p class="text-muted mb-0">Duplicates Blocked</p>
+        </div>
+    </div>
+
+    <div class="col-12 mt-2">
+        <div class="card p-4">
+            <h5 class="fw-bold mb-3">
+                <i class="bi bi-clock me-2 text-primary"></i>Recent Invoices
+            </h5>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Invoice ID</th>
+                            <th>Vendor</th>
+                            <th>Invoice No</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentInvoices">
+                        <tr>
+                            <td colspan="6" class="text-center">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const token = '@Html.Raw(Context.Session.GetString("Token") ?? "")';
+
+        async function loadDashboard() {
+            if (!token) {
+                window.location.href = '/Auth/Login';
+                return;
+            }
+
+            const response = await fetch('/api/dashboard/summary', {
+                headers: {
+                    'Authorization': 'Bearer ' + token,
+                    'Content-Type': 'application/json'
+                }
+            });
+
+            if (response.status === 401 || response.status === 403) {
+                window.location.href = '/Auth/Login';
+                return;
+            }
+
+            const result = await response.json();
+
+            if (result.success) {
+                const d = result.data;
+
+                document.getElementById('totalInvoices').textContent  = d.invoiceSummary.TotalInvoices  ?? 0;
+                document.getElementById('underReview').textContent    = d.invoiceSummary.UnderReview    ?? 0;
+                document.getElementById('approved').textContent       = d.invoiceSummary.Approved       ?? 0;
+                document.getElementById('rejected').textContent       = d.invoiceSummary.Rejected       ?? 0;
+                document.getElementById('approvedAmount').textContent = '₹' + (d.invoiceSummary.ApprovedAmount ?? 0).toLocaleString();
+                document.getElementById('pendingAmount').textContent  = '₹' + (d.invoiceSummary.PendingAmount  ?? 0).toLocaleString();
+                document.getElementById('duplicates').textContent     = d.stagingSummary.BlockedDuplicates ?? 0;
+
+                const tbody = document.getElementById('recentInvoices');
+
+                if (!d.recentInvoices || d.recentInvoices.length === 0) {
+                    tbody.innerHTML = '<tr><td colspan="6" class="text-center">No invoices yet</td></tr>';
+                    return;
+                }
+
+                tbody.innerHTML = d.recentInvoices.map(i => `
+                    <tr>
+                        <td>${i.InvoiceId}</td>
+                        <td>${i.VendorName}</td>
+                        <td>${i.InvoiceNo}</td>
+                        <td>₹${(i.Amount ?? 0).toLocaleString()}</td>
+                        <td>${getBadge(i.Status)}</td>
+                        <td>${new Date(i.CreatedAt).toLocaleDateString()}</td>
+                    </tr>
+                `).join('');
+            }
+        }
+
+        function getBadge(status) {
+            const badges = {
+                'UnderReview': '<span class="badge bg-warning">Under Review</span>',
+                'Approved':    '<span class="badge bg-success">Approved</span>',
+                'Rejected':    '<span class="badge bg-danger">Rejected</span>',
+                'Duplicate':   '<span class="badge bg-secondary">Duplicate</span>'
+            };
+            return badges[status] || status;
+        }
+
+        loadDashboard();
+    </script>
+}

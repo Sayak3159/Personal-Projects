@@ -1,0 +1,178 @@
+﻿@{
+    ViewData["Title"] = "User Management";
+    Layout = "_Layout";
+}
+
+<div class="row mt-4 px-3">
+    <div class="col-12 mb-3">
+        <div id="pageError" class="alert alert-danger d-none mx-3"></div>
+        <div id="pageSuccess" class="alert alert-success d-none mx-3"></div>
+        <h4 class="fw-bold">
+            <i class="bi bi-people me-2 text-primary"></i>User Management
+        </h4>
+    </div>
+
+    <!-- Create Finance User -->
+    <div class="col-md-4 mb-4">
+        <div class="card p-4">
+            <h6 class="fw-bold mb-3">
+                <i class="bi bi-person-plus me-2 text-primary"></i>Create Finance User
+            </h6>
+            <div id="createError" class="alert alert-danger d-none"></div>
+            <div id="createSuccess" class="alert alert-success d-none"></div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" id="financeEmail" class="form-control"
+                       placeholder="Enter email" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" id="financePassword" class="form-control"
+                       placeholder="Enter password" />
+            </div>
+            <button class="btn btn-primary w-100" onclick="createFinanceUser()">
+                <i class="bi bi-person-check me-2"></i>Create User
+            </button>
+        </div>
+    </div>
+
+    <!-- User List -->
+    <div class="col-md-8 mb-4">
+        <div class="card p-4">
+            <h6 class="fw-bold mb-3">
+                <i class="bi bi-list-ul me-2 text-primary"></i>All Users
+            </h6>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userList">
+                        <tr>
+                            <td colspan="5" class="text-center">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const token      = '@Html.Raw(Context.Session.GetString("Token") ?? "")';
+        const adminEmail = '@Html.Raw(Context.Session.GetString("Email") ?? "")';
+
+        async function loadUsers() {
+            const response = await fetch('/api/admin/users', {
+                headers: { 'Authorization': 'Bearer ' + token }
+            });
+
+            const result = await response.json();
+            console.log('Users Response:', JSON.stringify(result));
+
+            const tbody = document.getElementById('userList');
+
+            if (result.success && result.data && result.data.length > 0) {
+                tbody.innerHTML = result.data.map(function(u) {
+                    const userId   = u.UserId    || u.userId    || '-';
+                    const email    = u.Email     || u.email     || '-';
+                    const role     = u.Role      || u.role      || '-';
+                    const isActive = u.IsActive  !== undefined ? u.IsActive : u.isActive;
+
+                    return '<tr>'
+                        + '<td>' + userId + '</td>'
+                        + '<td>' + email + '</td>'
+                        + '<td>' + getRoleBadge(role) + '</td>'
+                        + '<td>' + (isActive
+                            ? '<span class="badge bg-success">Active</span>'
+                            : '<span class="badge bg-danger">Inactive</span>') + '</td>'
+                        + '<td>' + (isActive && role !== 'Admin'
+                            ? '<button class="btn btn-sm btn-outline-danger" onclick="deactivateUser(' + userId + ', \'' + email + '\')">'
+                            + '<i class="bi bi-slash-circle me-1"></i>Deactivate</button>'
+                            : '-') + '</td>'
+                        + '</tr>';
+                }).join('');
+            } else {
+                tbody.innerHTML = '<tr><td colspan="5" class="text-center">No users found</td></tr>';
+            }
+        }
+
+        function getRoleBadge(role) {
+            const badges = {
+                'Admin':   '<span class="badge bg-danger">Admin</span>',
+                'Finance': '<span class="badge bg-primary">Finance</span>',
+                'Vendor':  '<span class="badge bg-success">Vendor</span>'
+            };
+            return badges[role] || role;
+        }
+
+        async function createFinanceUser() {
+            const email      = document.getElementById('financeEmail').value;
+            const password   = document.getElementById('financePassword').value;
+            const errorMsg   = document.getElementById('createError');
+            const successMsg = document.getElementById('createSuccess');
+
+            errorMsg.classList.add('d-none');
+            successMsg.classList.add('d-none');
+
+            const response = await fetch('/api/admin/user/create', {
+                method: 'POST',
+                headers: {
+                    'Content-Type':  'application/json',
+                    'Authorization': 'Bearer ' + token
+                },
+                body: JSON.stringify({ email, password })
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+                successMsg.textContent = 'Finance user created successfully!';
+                successMsg.classList.remove('d-none');
+                document.getElementById('financeEmail').value    = '';
+                document.getElementById('financePassword').value = '';
+                loadUsers();
+            } else {
+                errorMsg.textContent = result.message;
+                errorMsg.classList.remove('d-none');
+            }
+        }
+
+                async function deactivateUser(userId, email) {
+                const confirmed = window.confirm('Are you sure you want to deactivate ' + email + '?');
+        if (!confirmed) return;
+
+            const response = await fetch('/api/admin/user/deactivate', {
+                method: 'PUT',
+                headers: {
+                    'Content-Type':  'application/json',
+                    'Authorization': 'Bearer ' + token
+                },
+                body: JSON.stringify({
+                    userId:    userId,
+                    changedBy: adminEmail
+                })
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+                document.getElementById('pageSuccess').textContent = 'User deactivated successfully!';
+                document.getElementById('pageSuccess').classList.remove('d-none');
+                loadUsers();
+            } else {
+                document.getElementById('pageError').textContent = result.message;
+                document.getElementById('pageError').classList.remove('d-none');
+            }
+        }
+
+        loadUsers();
+    </script>
+}

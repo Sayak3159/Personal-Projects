@@ -1,0 +1,227 @@
+﻿@{
+    ViewData["Title"] = "Submit Invoice";
+    Layout = "_Layout";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-7">
+        <div class="card p-4">
+            <h4 class="fw-bold mb-4">
+                <i class="bi bi-file-earmark-plus me-2 text-primary"></i>Submit Invoice
+            </h4>
+
+            <div id="errorMsg" class="alert alert-danger d-none"></div>
+            <div id="successMsg" class="alert alert-success d-none"></div>
+            <div id="duplicateMsg" class="alert alert-warning d-none"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Invoice Number</label>
+                <input type="text" id="invoiceNo" class="form-control"
+                       placeholder="e.g. INV001" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Invoice Date</label>
+                <input type="date" id="invoiceDate" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Amount (₹)</label>
+                <input type="number" id="amount" class="form-control"
+                       placeholder="Enter amount" />
+            </div>
+
+            <hr />
+            <h6 class="fw-bold mb-3">
+                <i class="bi bi-list-ul me-2"></i>Line Items
+            </h6>
+
+            <div id="lineItems">
+                <div class="row mb-2 line-item">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control item-desc"
+                               placeholder="Description" />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="number" class="form-control item-qty"
+                               placeholder="Qty" />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="number" class="form-control item-price"
+                               placeholder="Unit Price" />
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-outline-secondary btn-sm mb-3"
+                    onclick="addLineItem()">
+                <i class="bi bi-plus me-1"></i>Add Line Item
+            </button>
+
+            <button class="btn btn-primary w-100" onclick="submitInvoice()">
+                <i class="bi bi-send me-2"></i>Submit Invoice
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const token     = '@Html.Raw(Context.Session.GetString("Token") ?? "")';
+        const changedBy = '@Html.Raw(Context.Session.GetString("Email") ?? "")';
+        const vendorId  = 1;
+                document.getElementById('invoiceNo').addEventListener('blur', function() {
+            if (!this.value.trim()) showFieldError('invoiceNo', 'Invoice number is required.');
+            else if (this.value.trim().length < 3) showFieldError('invoiceNo', 'Invoice number must be at least 3 characters.');
+            else clearFieldError('invoiceNo');
+        });
+
+        document.getElementById('invoiceDate').addEventListener('blur', function() {
+            if (!this.value) showFieldError('invoiceDate', 'Invoice date is required.');
+            else {
+                const today = new Date().toISOString().split('T')[0];
+                if (this.value > today) showFieldError('invoiceDate', 'Invoice date cannot be in the future.');
+                else clearFieldError('invoiceDate');
+            }
+        });
+
+        document.getElementById('amount').addEventListener('blur', function() {
+            if (!this.value || parseFloat(this.value) <= 0)
+                showFieldError('amount', 'Amount must be greater than 0.');
+            else clearFieldError('amount');
+        });
+
+        console.log('Token:', token);
+        console.log('ChangedBy:', changedBy);
+
+        function addLineItem() {
+            const div = document.createElement('div');
+            div.className = 'row mb-2 line-item';
+            const html = '<div class="col-md-6"><input type="text" class="form-control item-desc" placeholder="Description" /></div>'
+                       + '<div class="col-md-3"><input type="number" class="form-control item-qty" placeholder="Qty" /></div>'
+                       + '<div class="col-md-3"><input type="number" class="form-control item-price" placeholder="Unit Price" /></div>';
+            div.innerHTML = html;
+            document.getElementById('lineItems').appendChild(div);
+        }
+
+                function showFieldError(inputId, message) {
+            const input = document.getElementById(inputId);
+            input.style.borderColor = '#ef4444';
+            input.style.boxShadow   = '0 0 0 2px rgba(239,68,68,0.15)';
+            let feedback = input.nextElementSibling;
+            if (!feedback || !feedback.classList.contains('field-error')) {
+                feedback = document.createElement('div');
+                feedback.className = 'field-error';
+                feedback.style.cssText = 'font-size:0.78rem;color:#ef4444;margin-top:4px;';
+                input.parentNode.insertBefore(feedback, input.nextSibling);
+            }
+            feedback.textContent = message;
+        }
+
+        function clearFieldError(inputId) {
+            const input = document.getElementById(inputId);
+            input.style.borderColor = '';
+            input.style.boxShadow   = '';
+            const feedback = input.nextElementSibling;
+            if (feedback && feedback.classList.contains('field-error')) {
+                feedback.textContent = '';
+            }
+        }
+
+                async function submitInvoice() {
+            const invoiceNo   = document.getElementById('invoiceNo').value.trim();
+            const invoiceDate = document.getElementById('invoiceDate').value;
+            const amount      = document.getElementById('amount').value;
+            const errorMsg    = document.getElementById('errorMsg');
+            const successMsg  = document.getElementById('successMsg');
+            const dupMsg      = document.getElementById('duplicateMsg');
+
+            errorMsg.classList.add('d-none');
+            successMsg.classList.add('d-none');
+            dupMsg.classList.add('d-none');
+
+            // Validation
+            let valid = true;
+
+                   if (!invoiceNo) {
+            showFieldError('invoiceNo', 'Invoice number is required.');
+            valid = false;
+        } else if (invoiceNo.length < 3) {
+            showFieldError('invoiceNo', 'Invoice number must be at least 3 characters.');
+            valid = false;
+        } else { clearFieldError('invoiceNo'); }
+
+            if (!invoiceDate) {
+                showFieldError('invoiceDate', 'Invoice date is required.');
+                valid = false;
+            } else {
+                const today    = new Date().toISOString().split('T')[0];
+                if (invoiceDate > today) {
+                    showFieldError('invoiceDate', 'Invoice date cannot be in the future.');
+                    valid = false;
+                } else { clearFieldError('invoiceDate'); }
+            }
+
+            if (!amount || parseFloat(amount) <= 0) {
+                showFieldError('amount', 'Amount must be greater than 0.');
+                valid = false;
+            } else { clearFieldError('amount'); }
+
+            const lineItems = [];
+            let lineItemValid = true;
+            document.querySelectorAll('.line-item').forEach(row => {
+                const desc  = row.querySelector('.item-desc').value.trim();
+                const qty   = row.querySelector('.item-qty').value;
+                const price = row.querySelector('.item-price').value;
+                if (desc) {
+                    if (!qty || parseInt(qty) <= 0) { lineItemValid = false; }
+                    if (!price || parseFloat(price) <= 0) { lineItemValid = false; }
+                    lineItems.push({
+                        description: desc,
+                        quantity:    parseInt(qty),
+                        unitPrice:   parseFloat(parseFloat(price).toFixed(2))
+                    });
+                }
+            });
+
+            if (lineItems.length === 0) {
+                errorMsg.textContent = 'Please add at least one line item with a description.';
+                errorMsg.classList.remove('d-none');
+                valid = false;
+            } else if (!lineItemValid) {
+                errorMsg.textContent = 'All line items must have valid quantity and unit price greater than 0.';
+                errorMsg.classList.remove('d-none');
+                valid = false;
+            }
+
+            if (!valid) return;
+
+            const response = await fetch('/api/invoice/submit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type':  'application/json',
+                    'Authorization': 'Bearer ' + token
+                },
+                body: JSON.stringify({
+                    vendorId:    vendorId,
+                    invoiceNo:   invoiceNo,
+                    invoiceDate: invoiceDate,
+                    amount:      parseFloat(parseFloat(amount).toFixed(2)),
+                    lineItems:   lineItems,
+                    changedBy:   changedBy
+                })
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+                successMsg.textContent = 'Invoice submitted successfully and is under review!';
+                successMsg.classList.remove('d-none');
+            } else if (result.message.includes('Duplicate')) {
+                dupMsg.textContent = '⚠️ Duplicate invoice found!';
+                dupMsg.classList.remove('d-none');
+            } else {
+                errorMsg.textContent = result.message;
+                errorMsg.classList.remove('d-none');
+            }
+        }
+    </script>
+}
